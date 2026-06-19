@@ -1,0 +1,1 @@
+from world_multidreamer.model.modules.backbone.adapter import VTCQwen3VLBackbone

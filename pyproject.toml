@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=67", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "world-multidreamer-robocasa365-eval"
+version = "0.1.0"
+description = "Evaluation-only RoboCasa365 runner for WorldMultiDreamer policies."
+readme = "README.md"
+requires-python = "==3.10.*"
+license = {text = "Apache-2.0"}
+dependencies = [
+    "accelerate>=0.34",
+    "albumentations==1.4.18",
+    "av>=15.0.0",
+    "diffusers==0.35.1",
+    "dm-tree==0.1.8",
+    "gymnasium>=1.2.0",
+    "huggingface-hub>=0.26",
+    "msgpack>=1.1.0",
+    "numpy>=1.26,<2",
+    "opencv-python-headless>=4.11",
+    "packaging>=24.0",
+    "pandas>=2.2",
+    "peft==0.17.1",
+    "Pillow>=10.0",
+    "pyzmq>=27.0",
+    "PyYAML>=6.0",
+    "requests>=2.32",
+    "safetensors>=0.4.5",
+    "scipy>=1.15",
+    "torch>=2.7",
+    "torchvision>=0.22",
+    "tqdm>=4.66",
+    "transformers==4.57.0",
+]
+
+[project.optional-dependencies]
+cuda = [
+    "flash-attn==2.7.4.post1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src"]
